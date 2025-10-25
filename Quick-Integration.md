@@ -1,5 +1,5 @@
 ## Quick Integration
-### Add Repository:
+### 1.Add Repository:
 Add the following to the settings.gradle in your project root directory:
 
 ```gradle
